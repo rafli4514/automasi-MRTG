@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome MRTG ICON+",
+  "Type": "App",
+  "Id": "BLGPAaWIM06r4IYNsFedEA",
+  "Reference": "X5xLrP3aXku19tQ5YqikmQ/BLGPAaWIM06r4IYNsFedEA",
+  "Created": "2025-09-18T16:19:04.9719401Z",
+  "Updated": "2025-09-18T16:19:04.9719401Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome MRTG ICON+(1)",
+  "Type": "Screen",
+  "Id": "7Vbn79Cwc0WzP-7bv8NViQ",
+  "Reference": "X5xLrP3aXku19tQ5YqikmQ/7Vbn79Cwc0WzP-7bv8NViQ",
+  "ParentRef": "X5xLrP3aXku19tQ5YqikmQ/V0LssSdheEuGscPAx7zGCg",
+  "Created": "2025-09-18T16:24:23.1270007Z",
+  "Updated": "2025-09-18T16:24:23.1270007Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

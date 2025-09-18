@@ -1,0 +1,6 @@
+{
+  "Name": "Automasi Laporan MRTG",
+  "ProjectType": "Process",
+  "Description": "Automasi penginputan SID melalui excel dan mengambil screenshot pada web MRTG Icon Plus lalu membuatnya di word\r\n",
+  "MainFile": "Main.xaml"
+}
